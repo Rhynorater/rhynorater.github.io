@@ -25,7 +25,7 @@ description: Full-time bug bounty hunter and co-founder of the Critical Thinking
 # List of links in the navigation bar
 navbar-links:
   About Me: "aboutme"
-  Critical Thinking Podcast: "https://www.criticalthinkingpodcast.io/"
+  Critical Thinking Podcast: "https://criticalthinkingpodcast.io"
   # Resources:
   #   - Beautiful Jekyll: "http://deanattali.com/beautiful-jekyll/"
   #   - Learn markdown: "http://www.markdowntutorial.com/"
