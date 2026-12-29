@@ -3,11 +3,11 @@ layout: page
 title: About me
 ---
 
-My name is Justin Gardner (also known as Rhynorater). I am a full-time bug bounty hunter living in Richmond, Virginia (prev. Yokohama, Japan). I co-founded the [Critical Thinking - Bug Bounty Podcast](https://www.criticalthinkingpodcast.io/) (CTBB), and I own Crit Digital LLC, the company that owns the podcast. I am also an advisor to [Caido](https://caido.io). My security interests encompass everything from web application hacking, to 0-day hunting via source code review/reverse engineering, to hardware/IoT devices, to novel security research.
+My name is Justin Gardner (also known as Rhynorater). I am a full-time bug bounty hunter living in Richmond, Virginia (prev. Yokohama, Japan). I co-founded the [Critical Thinking - Bug Bounty Podcast](https://www.criticalthinkingpodcast.io/) (CTBB). I am also an advisor to [Caido](https://caido.io). My security interests encompass everything from web application hacking, to 0-day hunting via source code review/reverse engineering, to hardware/IoT devices, to novel security research.
 
 [CTBB](https://www.criticalthinkingpodcast.io/) is a weekly technical bug bounty podcast, by hackers for hackers. It has been running since 2023 and now has 200+ episodes. Related projects include the [HackerNotes](https://blog.criticalthinkingpodcast.io/) newsletter, the [Discord community](https://www.criticalthinkingpodcast.io/discord-landing/), and [Critical Research Lab](https://lab.ctbb.show/), which pays hackers for published research.
 
-I've been a full-time bounty hunter since March of 2020, and over this time I've competed in nearly every HackerOne Live Hacking Event and deep-dived many private/public HackerOne programs. I have found over 700 vulnerabilities on HackerOne and reached the top 35 in the HackerOne all-time leaderboard. I am a [HackerOne Brand Ambassador](https://www.hackerone.com/hackers/brand-ambassador-program) for the US South. I previously worked for [SynerComm](https://synercomm.com) as a Penetration Tester and [Veivos](https://www.veivos.com) as an IT Architect. Profiles: [HackerOne](https://hackerone.com/rhynorater), [Bugcrowd](https://bugcrowd.com/h/rhynorater), [Google Bug Hunters](https://bughunters.google.com/profile/11d605f1-2301-4026-9c12-35db14165e6e), [X](https://x.com/Rhynorater), [LinkedIn](https://www.linkedin.com/in/rhynorater/), and [CTBB](https://www.criticalthinkingpodcast.io/).
+I've been a full-time bounty hunter since March of 2020, and over this time I've competed in nearly every HackerOne Live Hacking Event and deep-dived many private/public HackerOne programs. I have found over 700 vulnerabilities on HackerOne and reached the top 35 in the HackerOne all-time leaderboard. I previously worked for [SynerComm](https://synercomm.com) as a Penetration Tester and [Veivos](https://www.veivos.com) as an IT Architect. Profiles: [HackerOne](https://hackerone.com/rhynorater), [Bugcrowd](https://bugcrowd.com/h/rhynorater), [Google Bug Hunters](https://bughunters.google.com/profile/11d605f1-2301-4026-9c12-35db14165e6e), [X](https://x.com/Rhynorater), [LinkedIn](https://www.linkedin.com/in/rhynorater/), and [CTBB](https://www.criticalthinkingpodcast.io/).
 
 Outside of security, I am a foster and adoptive dad to two teenage girls. My hobbies are language learning (Japanese: Fluent-ish, Italian: Rusty Intermediate), Volleyball, Jiu-Jitsu, and spending time with my lovely wife Mariah.
 
@@ -17,7 +17,7 @@ I really enjoy mentoring and teaching. If you would like assistance getting into
 
 ### certifications and awards
  - "Most Impactful Report Award" Prompt2Pwn 2026 (Meta)
- - "2nd Place" bugSWAT Maryland 2026
+ - "2nd Place" Bugcrowd Bug Bash Maryland 2026
  - "Exterminator" H1-361 2026
  - "1st Place" H1-468 Stockholm 2025
  - "Most Valuable Hacker (team)" Google AI bugSWAT Tokyo 2025, with rez0, Ciarán (monke), and Lupin
