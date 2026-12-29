@@ -17,8 +17,8 @@ github:
   icon: "fa-github"
 
 twitter:
-  name: "Twitter"
-  baseURL: "https://twitter.com/"
+  name: "X"
+  baseURL: "https://x.com/"
   icon: "fa-twitter"
 
 reddit:

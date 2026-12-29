@@ -18,23 +18,26 @@ title: Rhynorater's InfoSec Blog
 title-img: /img/rhynorater.png
 
 # Short description of your site
-description: Quick write-ups and things I think are interesting
+description: Full-time bug bounty hunter and co-founder of the Critical Thinking - Bug Bounty Podcast
 
 # --- Navigation bar options --- #
 
 # List of links in the navigation bar
 navbar-links:
   About Me: "aboutme"
-  Critical Thinking Podcast: "https://l.ctbb.show/rhynoraterpod"
+  Critical Thinking Podcast: "https://criticalthinkingpodcast.io"
   # Resources:
   #   - Beautiful Jekyll: "http://deanattali.com/beautiful-jekyll/"
   #   - Learn markdown: "http://www.markdowntutorial.com/"
   #   - GitHub Pages: "https://pages.github.com/"
   Links: 
-      - Twitter: "https://twitter.com/rhynorater"
+      - X: "https://x.com/Rhynorater"
+      - LinkedIn: "https://www.linkedin.com/in/rhynorater/"
       - Github: "https://github.com/rhynorater"
       - HackerOne: "https://hackerone.com/rhynorater"
-      - BugCrowd: "https://bugcrowd.com/rhynorater"
+      - Bugcrowd: "https://bugcrowd.com/h/rhynorater"
+      - Google Bug Hunters: "https://bughunters.google.com/profile/11d605f1-2301-4026-9c12-35db14165e6e"
+      - CTBB: "https://www.criticalthinkingpodcast.io/"
 
 # Image to show in the navigation bar - image must be a square (width = height)
 # Remove this parameter if you don't want an image in the navbar
@@ -71,6 +74,7 @@ footer-link-col: "#404040"
 # Important: you must keep the "name" parameter, everything else you can remove
 author:
   name: Justin Gardner
+  twitter: rhynorater
 
 # Select your active Social Network Links.
 # Uncomment the links you want to show in the footer and add your information to each link.
@@ -81,6 +85,7 @@ social-network-links:
   email: "justin[atSign]rhynorater.com"
   github: rhynorater
   twitter: rhynorater
+  linkedin: rhynorater
 #  reddit: yourname
 #  google-plus: +DeanAttali
 #  linkedin: daattali
